@@ -95,11 +95,7 @@ Develop a simple REST API with 2 endpoints:
 
 ## Important Note on AI Tool Usage
 
-Candidates are welcome to use AI tools (e.g., ChatGPT, GitHub Copilot, etc.) to assist with writing or generating code as part of completing this challenge. However, if your submission is approved, the **next step will be a live technical interview**. During this session:
-
-- You will be expected to **explain your code design and decisions**.
-- You will be asked to make **live modifications or additions to the codebase**.
-- **AI tools will be permitted during the live session**, but you must demonstrate your own understanding and ability to work through the code.
+Candidates are welcome to use AI tools (e.g., ChatGPT, GitHub Copilot, etc.) to assist with writing or generating code as part of completing this challenge.
 
 This is intended to ensure that you fully grasp the implementation you submit and can build upon it independently.
 
