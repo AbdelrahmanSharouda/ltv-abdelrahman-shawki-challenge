@@ -1,4 +1,4 @@
-# Technical Recruiting Challenge: Data Pipeline & API Development
+# Data Pipeline & API Development
 
 ## Overview
 
