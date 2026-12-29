@@ -1,0 +1,59 @@
+version: '3.8'
+services:
+  db:
+    image: mysql:8.0
+    container_name: ltv_co_challenge_db
+    environment:
+      - MYSQL_ROOT_PASSWORD=rootpassword
+      - MYSQL_DATABASE=death_records_db
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./db:/docker-entrypoint-initdb.d
+      - ./data:/var/lib/mysql-files/
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-prootpassword"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - death_records_network
+
+# pipeline service will later be built from a Dockerfile and depends on the database being ready.
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pipeline_container
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./src:/app/src
+    networks:
+      - death_records_network
+
+# API service
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: api_container
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./api:/app/api
+      - ./src:/app/src
+    environment:
+      - PYTHONPATH=/app
+    command: ["uvicorn", "api.python.api_app:app", "--host", "0.0.0.0", "--port", "8000"]
+    networks:
+      - death_records_network
+
+networks:
+  death_records_network:
+    driver: bridge

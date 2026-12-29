@@ -1,0 +1,91 @@
+record_id,last_name,first_name,middle_name,event_type,death_date,country,country_type,state,state_type,county,county_type,birth_event_type,birth_date,birth_country,birth_country_type,birth_state,birth_state_type,mother_maiden_name,father_last_name,age_at_death,gender,gender_code
+1,Abernathy,David,Edward,Death,1941-07-11,United States,Country,California,State,San Diego,County,Birth,1885-07-13,United States,Country,Nevada,State,DAVIDSON,ABERNATHY,56,Male,M
+2,Barnes,Eliza,Ann,Death,1941-03-12,United States,Country,California,State,Santa Clara,County,Birth,1879-09-22,United States,Country,Michigan,State,JOHNSON,BARNES,61,Female,F
+3,Morrison,Sarah,Beth,Death,1941-07-19,United States,Country,California,State,Orange,County,Birth,1883-02-11,United States,Country,Texas,State,WILLIAMS,MORRISON,58,Female,F
+4,Jones,Michael,Lee,Death,1941-10-23,United States,Country,California,State,San Bernardino,County,Birth,1900-11-30,United States,Country,Ohio,State,MILLER,JONES,40,Male,M
+5,Smith,Benjamin,Henry,Death,1941-02-15,United States,Country,California,State,Fresno,County,Birth,1872-08-21,United States,Country,Arizona,State,PARKER,SMITH,68,Male,M
+6,Taylor,Mary,Elizabeth,Death,1941-09-11,United States,Country,California,State,Riverside,County,Birth,1890-12-05,United States,Country,Kansas,State,ADAMS,TAYLOR,50,Female,F
+7,Clark,Emma,James,Death,1941-05-20,United States,Country,California,State,Sacramento,County,Birth,1889-03-17,United States,Country,Louisiana,State,BROWN,CLARK,52,Female,F
+8,Harris,Jane,Marie,Death,1941-04-09,United States,Country,California,State,San Francisco,County,Birth,1878-11-14,United States,Country,Florida,State,WILLIAMS,HARRIS,62,Female,F
+9,Miller,Daniel,Lincoln,Death,1941-12-25,United States,Country,California,State,Los Angeles,County,Birth,1886-07-02,United States,Country,Georgia,State,GIBSON,MILLER,55,Male,M
+10,Wilson,George,Alfred,Death,1941-08-13,United States,Country,California,State,San Joaquin,County,Birth,1875-02-28,United States,Country,Colorado,State,DAVIS,WILSON,66,Male,M
+11,Anderson,Olivia,James,Death,1941-06-14,United States,Country,California,State,Alameda,County,Birth,1887-04-18,United States,Country,Illinois,State,THOMPSON,ANDERSON,54,Female,F
+12,Thomas,Charles,Edward,Death,1941-11-08,United States,Country,California,State,Contra Costa,County,Birth,1892-09-25,United States,Country,Indiana,State,WHITE,THOMAS,49,Male,M
+13,Moore,Matthew,Beth,Death,1941-12-03,United States,Country,California,State,Solano,County,Birth,1884-03-12,United States,Country,Missouri,State,LEWIS,MOORE,57,Male,M
+14,Jackson,Michael,Lee,Death,1941-07-29,United States,Country,California,State,Stanislaus,County,Birth,1895-11-07,United States,Country,Tennessee,State,ADAMS,JACKSON,45,Male,M
+15,Martin,Sophia,Henry,Death,1941-04-16,United States,Country,California,State,Merced,County,Birth,1878-12-30,United States,Country,Kentucky,State,CLARK,MARTIN,62,Female,F
+16,Lee,Mary,Elizabeth,Death,1941-10-05,United States,Country,California,State,San Mateo,County,Birth,1891-05-14,United States,Country,Virginia,State,ROBINSON,LEE,50,Female,F
+17,Thompson,Anthony,James,Death,1941-01-22,United States,Country,California,State,Santa Cruz,County,Birth,1883-08-09,United States,Country,North Carolina,State,HARRIS,THOMPSON,57,Male,M
+18,White,Jane,Marie,Death,1941-03-28,United States,Country,California,State,Monterey,County,Birth,1889-01-17,United States,Country,South Carolina,State,DAVIS,WHITE,52,Female,F
+19,Harris,Isabella,Lincoln,Death,1941-09-15,United States,Country,California,State,San Luis Obispo,County,Birth,1886-06-23,United States,Country,Alabama,State,MARTIN,HARRIS,55,Female,F
+20,Clark,George,Alfred,Death,1941-05-11,United States,Country,California,State,Santa Barbara,County,Birth,1874-10-31,United States,Country,Mississippi,State,LEWIS,CLARK,66,Male,M
+21,Lewis,Christopher,James,Death,1941-08-07,United States,Country,California,State,Ventura,County,Birth,1893-02-14,United States,Country,Arkansas,State,THOMPSON,LEWIS,48,Male,M
+22,Robinson,Charles,Edward,Death,1941-12-19,United States,Country,California,State,Kern,County,Birth,1888-07-26,United States,Country,Louisiana,State,WHITE,ROBINSON,53,Male,M
+23,Walker,Ava,Beth,Death,1941-11-02,United States,Country,California,State,Tulare,County,Birth,1885-04-08,United States,Country,Oklahoma,State,ADAMS,WALKER,56,Female,F
+24,Perez,Michael,Lee,Death,1941-06-30,United States,Country,California,State,Kings,County,Birth,1897-01-19,United States,Country,New Mexico,State,CLARK,PEREZ,44,Male,M
+25,Hall,Joseph,Henry,Death,1941-04-25,United States,Country,California,State,Madera,County,Birth,1879-12-03,United States,Country,Utah,State,MARTIN,HALL,61,Male,M
+26,Allen,Mary,Elizabeth,Death,1941-10-12,United States,Country,California,State,Mariposa,County,Birth,1890-03-21,United States,Country,Nevada,State,LEWIS,ALLEN,51,Female,F
+27,Young,Mia,James,Death,1941-07-08,United States,Country,California,State,Tuolumne,County,Birth,1882-09-15,United States,Country,Idaho,State,THOMPSON,YOUNG,58,Female,F
+28,King,Jane,Marie,Death,1941-02-14,United States,Country,California,State,Calaveras,County,Birth,1887-11-28,United States,Country,Montana,State,WHITE,KING,53,Female,F
+29,Wright,Andrew,Lincoln,Death,1941-01-31,United States,Country,California,State,Amador,County,Birth,1884-05-06,United States,Country,Wyoming,State,ADAMS,WRIGHT,56,Male,M
+30,Lopez,George,Alfred,Death,1941-09-23,United States,Country,California,State,El Dorado,County,Birth,1876-08-12,United States,Country,Colorado,State,CLARK,LOPEZ,65,Male,M
+31,Hill,Abigail,James,Death,1941-03-05,United States,Country,California,State,Placer,County,Birth,1891-12-25,United States,Country,Kansas,State,MARTIN,HILL,49,Female,F
+32,Scott,Charles,Edward,Death,1941-11-18,United States,Country,California,State,Nevada,County,Birth,1889-06-14,United States,Country,Nebraska,State,LEWIS,SCOTT,52,Male,M
+33,Green,Joshua,Beth,Death,1941-08-04,United States,Country,California,State,Sierra,County,Birth,1886-02-27,United States,Country,South Dakota,State,THOMPSON,GREEN,55,Male,M
+34,Adams,Michael,Lee,Death,1941-05-29,United States,Country,California,State,Plumas,County,Birth,1894-10-09,United States,Country,North Dakota,State,WHITE,ADAMS,46,Male,M
+35,Baker,Emily,Henry,Death,1941-12-07,United States,Country,California,State,Lassen,County,Birth,1877-07-31,United States,Country,Minnesota,State,ADAMS,BAKER,64,Female,F
+36,Gonzalez,Mary,Elizabeth,Death,1941-04-02,United States,Country,California,State,Modoc,County,Birth,1892-01-16,United States,Country,Iowa,State,CLARK,GONZALEZ,49,Female,F
+37,Nelson,Alexander,James,Death,1941-10-28,United States,Country,California,State,Siskiyou,County,Birth,1881-04-22,United States,Country,Wisconsin,State,MARTIN,NELSON,60,Male,M
+38,Carter,Jane,Marie,Death,1941-07-12,United States,Country,California,State,Shasta,County,Birth,1888-09-05,United States,Country,Michigan,State,LEWIS,CARTER,52,Female,F
+39,Mitchell,Chloe,Lincoln,Death,1941-01-09,United States,Country,California,State,Trinity,County,Birth,1885-03-18,United States,Country,Ohio,State,THOMPSON,MITCHELL,55,Female,F
+40,Roberts,George,Alfred,Death,1941-06-25,United States,Country,California,State,Humboldt,County,Birth,1873-11-11,United States,Country,Pennsylvania,State,WHITE,ROBERTS,67,Male,M
+41,Turner,Ryan,James,Death,1941-03-17,United States,Country,California,State,Mendocino,County,Birth,1890-08-03,United States,Country,New York,State,ADAMS,TURNER,50,Male,M
+42,Phillips,Charles,Edward,Death,1941-09-30,United States,Country,California,State,Lake,County,Birth,1887-12-14,United States,Country,New Jersey,State,CLARK,PHILLIPS,53,Male,M
+43,Campbell,Alice,Beth,Death,1941-11-25,United States,Country,California,State,Sonoma,County,Birth,1884-06-28,United States,Country,Connecticut,State,MARTIN,CAMPBELL,57,Female,F
+44,Parker,Michael,Lee,Death,1941-05-03,United States,Country,California,State,Napa,County,Birth,1896-01-07,United States,Country,Rhode Island,State,LEWIS,PARKER,45,Male,M
+45,Evans,John,Henry,Death,1941-08-16,United States,Country,California,State,Yolo,County,Birth,1878-05-20,United States,Country,Vermont,State,THOMPSON,EVANS,63,Male,M
+46,Edwards,Mary,Elizabeth,Death,1941-12-11,United States,Country,California,State,Colusa,County,Birth,1891-10-12,United States,Country,New Hampshire,State,WHITE,EDWARDS,50,Female,F
+47,Collins,William,James,Death,1941-04-08,United States,Country,California,State,Sutter,County,Birth,1883-02-25,United States,Country,Maine,State,ADAMS,COLLINS,58,Male,M
+48,Stewart,Jane,Marie,Death,1941-07-21,United States,Country,California,State,Yuba,County,Birth,1889-09-08,United States,Country,Massachusetts,State,CLARK,STEWART,51,Female,F
+49,Sanchez,Frank,Lincoln,Death,1940-07-28,United States,Country,California,State,Glenn,County,Birth,1888-07-28,United States,Country,Delaware,State,MARTIN,SANCHEZ,52,Male,M
+50,Morris,George,Alfred,Death,1941-10-09,United States,Country,California,State,Butte,County,Birth,1875-07-29,United States,Country,Maryland,State,LEWIS,MORRIS,66,Male,M
+51,Johnson,Madison,Elizabeth,Death,1941-11-15,United States,Country,Texas,State,Harris,County,Birth,1882-03-14,United States,Country,California,State,DAVIS,JOHNSON,59,Female,F
+52,Davis,Charles,Franklin,Death,1941-08-22,United States,Country,Texas,State,Dallas,County,Birth,1887-09-08,United States,Country,New York,State,MILLER,DAVIS,53,Male,M
+53,Brown,Elizabeth,Jane,Death,1941-12-03,United States,Country,Texas,State,Travis,County,Birth,1890-06-25,United States,Country,Illinois,State,TAYLOR,BROWN,51,Female,F
+54,Wilson,Robert,Lee,Death,1941-04-18,United States,Country,Texas,State,Harris,County,Birth,1885-11-12,United States,Country,Ohio,State,ANDERSON,WILSON,55,Male,M
+55,Moore,James,Thomas,Death,1941-07-30,United States,Country,Texas,State,Bexar,County,Birth,1878-02-28,United States,Country,Pennsylvania,State,CLARK,MOORE,63,Male,M
+56,Taylor,William,Edward,Death,1941-09-14,United States,Country,Florida,State,Miami-Dade,County,Birth,1883-05-17,United States,Country,California,State,WHITE,TAYLOR,58,Male,M
+57,Anderson,William,Marie,Death,1941-06-07,United States,Country,Florida,State,Orange,County,Birth,1889-12-03,United States,Country,Michigan,State,LEWIS,ANDERSON,51,Male,M
+58,Thomas,Frank,Lincoln,Death,1941-01-25,United States,Country,Florida,State,Pinellas,County,Birth,1886-08-20,United States,Country,Georgia,State,ROBERTS,THOMAS,54,Male,M
+59,Clark,David,Beth,Death,1941-10-11,United States,Country,Florida,State,Miami-Dade,County,Birth,1892-04-06,United States,Country,Tennessee,State,DAVIS,CLARK,49,Male,M
+60,Lewis,George,Alfred,Death,1941-03-29,United States,Country,Florida,State,Broward,County,Birth,1877-01-15,United States,Country,Virginia,State,TAYLOR,LEWIS,64,Male,M
+61,Roberts,Sarah,Lee,Death,1941-05-16,United States,Country,New York,State,New York,County,Birth,1884-10-22,United States,Country,California,State,MILLER,ROBERTS,56,Female,F
+62,White,Charles,Edward,Death,1941-11-28,United States,Country,New York,State,Kings,County,Birth,1891-07-09,United States,Country,Texas,State,CLARK,WHITE,50,Male,M
+63,Miller,Benjamin,Elizabeth,Death,1941-08-05,United States,Country,New York,State,Queens,County,Birth,1888-03-31,United States,Country,Florida,State,TAYLOR,MILLER,53,Male,M
+64,Davis,Robert,James,Death,1941-12-21,United States,Country,New York,State,Bronx,County,Birth,1885-12-18,United States,Country,Illinois,State,ANDERSON,DAVIS,56,Male,M
+65,Taylor,Emma,Henry,Death,1941-02-08,United States,Country,New York,State,New York,County,Birth,1879-09-14,United States,Country,Ohio,State,CLARK,TAYLOR,61,Female,F
+66,Clark,Jane,Marie,Death,1941-07-13,United States,Country,Illinois,State,Cook,County,Birth,1893-05-27,United States,Country,California,State,WHITE,CLARK,48,Female,F
+67,Anderson,Daniel,Lincoln,Death,1941-09-26,United States,Country,Illinois,State,DuPage,County,Birth,1887-11-04,United States,Country,Michigan,State,LEWIS,ANDERSON,53,Male,M
+68,Lewis,Alice,Beth,Death,1941-04-12,United States,Country,Illinois,State,Cook,County,Birth,1890-08-21,United States,Country,Georgia,State,ROBERTS,LEWIS,50,Female,F
+69,Roberts,Olivia,Alfred,Death,1941-11-09,United States,Country,Illinois,State,Will,County,Birth,1876-06-13,United States,Country,Virginia,State,TAYLOR,ROBERTS,65,Female,F
+70,White,Michael,Lee,Death,1941-01-17,United States,Country,Illinois,State,Lake,County,Birth,1883-03-30,United States,Country,Tennessee,State,DAVIS,WHITE,57,Male,M
+71,Miller,Charles,Edward,Death,1941-06-24,United States,Country,Pennsylvania,State,Philadelphia,County,Birth,1881-10-11,United States,Country,California,State,TAYLOR,MILLER,59,Male,M
+72,Taylor,Alice,Beth,Death,1941-09-18,United States,Country,Pennsylvania,State,Allegheny,County,Birth,1888-04-29,United States,Country,Texas,State,CLARK,TAYLOR,53,Female,F
+73,Clark,Robert,James,Death,1941-12-06,United States,Country,Pennsylvania,State,Philadelphia,County,Birth,1885-07-16,United States,Country,Florida,State,ANDERSON,CLARK,56,Male,M
+74,Anderson,John,Henry,Death,1941-03-13,United States,Country,Pennsylvania,State,Montgomery,County,Birth,1879-12-23,United States,Country,New York,State,LEWIS,ANDERSON,61,Male,M
+75,Lewis,Mary,Elizabeth,Death,1941-08-31,United States,Country,Pennsylvania,State,Philadelphia,County,Birth,1892-01-07,United States,Country,Illinois,State,ROBERTS,LEWIS,49,Female,F
+76,Roberts,Frank,Lincoln,Death,1941-05-04,United States,Country,Ohio,State,Franklin,County,Birth,1886-11-20,United States,Country,California,State,WHITE,ROBERTS,54,Male,M
+77,White,Jane,Marie,Death,1941-10-27,United States,Country,Ohio,State,Cuyahoga,County,Birth,1889-06-13,United States,Country,Texas,State,MILLER,WHITE,52,Female,F
+78,Miller,George,Alfred,Death,1941-02-19,United States,Country,Ohio,State,Franklin,County,Birth,1877-03-26,United States,Country,Florida,State,TAYLOR,MILLER,63,Male,M
+79,Taylor,Alice,Beth,Death,1941-07-12,United States,Country,Ohio,State,Hamilton,County,Birth,1891-09-04,United States,Country,New York,State,CLARK,TAYLOR,49,Female,F
+80,Clark,Michael,Lee,Death,1941-11-25,United States,Country,Ohio,State,Franklin,County,Birth,1884-12-17,United States,Country,Illinois,State,ANDERSON,CLARK,56,Male,M
+81,Anderson,Charles,Edward,Death,1941-04-08,United States,Country,Michigan,State,Wayne,County,Birth,1882-08-14,United States,Country,California,State,LEWIS,ANDERSON,58,Male,M
+82,Lewis,Mary,Elizabeth,Death,1941-09-21,United States,Country,Michigan,State,Oakland,County,Birth,1887-05-31,United States,Country,Texas,State,ROBERTS,LEWIS,54,Female,F
+83,Roberts,Robert,James,Death,1941-01-14,United States,Country,Michigan,State,Wayne,County,Birth,1885-02-28,United States,Country,Florida,State,WHITE,ROBERTS,55,Male,M
+84,White,John,Henry,Death,1941-06-17,United States,Country,Michigan,State,Macomb,County,Birth,1878-10-05,United States,Country,New York,State,MILLER,WHITE,62,Male,M
+85,Miller,Jane,Marie,Death,1941-12-02,United States,Country,Michigan,State,Wayne,County,Birth,1890-07-22,United States,Country,Illinois,State,TAYLOR,MILLER,51,Female,F
+86,Taylor,Frank,Lincoln,Death,1941-08-14,United States,Country,Georgia,State,Fulton,County,Birth,1883-04-09,United States,Country,California,State,CLARK,TAYLOR,58,Male,M
+87,Clark,Alice,Beth,Death,1941-03-07,United States,Country,Georgia,State,DeKalb,County,Birth,1889-11-26,United States,Country,Texas,State,ANDERSON,CLARK,51,Female,F
+88,Anderson,George,Alfred,Death,1941-10-30,United States,Country,Georgia,State,Cobb,County,Birth,1876-06-18,United States,Country,Florida,State,LEWIS,ANDERSON,65,Male,M
+89,Lewis,Michael,Lee,Death,1941-05-23,United States,Country,Georgia,State,Fulton,County,Birth,1884-09-12,United States,Country,New York,State,ROBERTS,LEWIS,56,Male,M
+90,Roberts,Charles,Edward,Death,1941-11-16,United States,Country,Georgia,State,Gwinnett,County,Birth,1881-12-29,United States,Country,Illinois,State,WHITE,ROBERTS,59,Male,M
